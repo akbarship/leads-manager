@@ -1,0 +1,13 @@
+
+
+Webhook ulab project setup qilish {cm:2025-11-04}
+
+Databaseni setuo qilish {cm:2025-11-04}
+
+Lead qo'shish endpoint yozish
+Yandex bilan ulash
+Telegram botga lead keldi degan notification yuborish
+Botda admin va sales rolelarga bo'lish
+Admin uchun invite sales funksiyasini qo'shish
+Statistika bo'limini qo'shish
+Leadlarni google sheetga joylashni qo'shish
